@@ -12,8 +12,9 @@ Na página que abrir, clique em **EngenheiroAMS2-Instalador** (cerca de 195 MB).
 
 - **Box por voz:** pede a parada, ajusta combustível, pneus e reparos.
 - **Quem está por perto:** nome, posição e distância de quem está à frente e atrás.
+- **Um piloto pelo nome:** diga "piloto" e o sobrenome para saber a distância, se ele está chegando e se já parou.
 - **Carro ao lado:** avisa quando há carro à esquerda ou à direita.
-- **Estratégia:** diz quando parar e em que posição você voltaria.
+- **Estratégia:** diz quando parar, quanto tempo leva a parada programada no menu e em que posição você voltaria.
 - **Avisos automáticos:** largada, bandeiras, safety car, danos, pneus, combustível e ritmo.
 - **Protesto:** guarda o momento da corrida e quem estava perto, para você rever no replay.
 
@@ -50,14 +51,17 @@ Na página que abrir, clique em **EngenheiroAMS2-Instalador** (cerca de 195 MB).
 | Para | Diga, por exemplo |
 |---|---|
 | Parar | "box", "cancelar box" |
-| Combustível | "trinta litros", "encher o tanque", "combustível até o fim" |
+| Combustível | "trinta litros", "encher o tanque", "encher até o final" |
 | Pneus e reparos | "trocar pneus", "reparar tudo" |
 | Tudo junto | "box, vinte litros e trocar pneus" |
 | Adversários | "quem está na frente", "quem está atrás", "ameaça" |
-| Estratégia | "quando devo parar", "se eu parar agora" |
+| Um piloto | "piloto Rogério" (o sobrenome que aparece na tela) |
+| Estratégia | "quando devo parar", "tempo de parada", "se eu parar agora" |
 | Carro | "quanta gasolina", "como estão os pneus", "danos" |
 | Protesto | "protesto" |
 | Falar menos ou mais | "falar menos", "falar mais" |
+
+Se você mudar o menu de box com a mão, diga **"como está a parada"** para o engenheiro ler de novo.
 
 Todos os comandos estão no [manual do piloto (PDF)](MANUAL.pdf).
 
@@ -67,11 +71,11 @@ Todos os comandos estão no [manual do piloto (PDF)](MANUAL.pdf).
 - **Não recebe dados do jogo:** confira a opção Shared Memory e entre na pista.
 - **Outros problemas:** feche o engenheiro e abra **Testar o programa** no menu Iniciar. No fim, ele mostra onde salvou o arquivo `autoteste.txt`.
 
-Conte o que aconteceu em [Issues](https://github.com/rogeripa/engenheiro-ams2/issues): o que você falou, o que ele respondeu e o conteúdo do `autoteste.txt`. É preciso ter conta no GitHub, e o que você escrever ali fica público.
+Conte o que aconteceu em [Issues](https://github.com/rogeripa/engenheiro-ams2/issues): o que você falou, o que ele respondeu e o conteúdo do `autoteste.txt`. O texto da conversa fica em `%APPDATA%\Engenheiro AMS2\diagnostico\conversa.txt` e ajuda a descobrir o que ele entendeu errado. É preciso ter conta no GitHub, e o que você escrever ali fica público.
 
 ## Privacidade
 
-A voz e o reconhecimento de fala rodam no seu computador. O programa não envia áudio nem dados da corrida.
+A voz e o reconhecimento de fala rodam no seu computador. O programa não envia áudio nem dados da corrida. O texto da conversa fica gravado só no seu computador, e o áudio não é gravado.
 
 ## Atualizar ou remover
 
