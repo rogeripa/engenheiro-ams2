@@ -14,7 +14,7 @@ Na página que abrir, clique em **EngenheiroAMS2-Instalador** (cerca de 195 MB).
 - **Quem está por perto:** nome, posição e distância de quem está à frente e atrás.
 - **Um piloto pelo nome:** diga "piloto" e o sobrenome para saber a distância, se ele está chegando e se já parou.
 - **Parada dos rivais:** avisa quando quem está logo à frente ou atrás entra no box, e como ele voltou.
-- **Carro ao lado:** avisa quando há carro à esquerda ou à direita.
+- **Carro ao lado:** avisa quando há carro à esquerda ou à direita. Vem desligado: para ligar, diga "ativar observador".
 - **Estratégia:** diz quando parar, quanto tempo leva a parada programada no menu e em que posição você voltaria.
 - **Avisos automáticos:** largada, bandeiras, safety car, danos, pneus, combustível e ritmo.
 - **Protesto:** guarda o momento da corrida e quem estava perto, para você rever no replay.
@@ -42,6 +42,7 @@ Na página que abrir, clique em **EngenheiroAMS2-Instalador** (cerca de 195 MB).
    | Pedir box (Request Pitstop) | F10 |
 
 3. Feche o CrewChief, se você usa. Os dois falariam ao mesmo tempo.
+4. O jogo já avisa de carro ao lado, com o **Observador**. Por isso, esses avisos do engenheiro vêm desligados. Se preferir os do engenheiro, diga "ativar observador" e desligue o Observador nas configurações do jogo, para não ouvir em dobro.
 
 ## Usar
 
